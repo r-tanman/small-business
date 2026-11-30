@@ -59,6 +59,9 @@ Also check in Square:
 2. **Google Business Profile.** Accurate weekend hours, fresh photos, posts and review replies, since this is often how people from further away find a café.
 3. **RedNote.** Test one channel aimed at the audience Frances described, before committing time to it.
 4. **Weekend reasons to visit.** Weekend-only items or limited drops that give people a reason to come, announced online.
+5. **Sell-out posts.** A Thursday or Friday post about the weekend's batch, such as the apple croissant that's gone before 9am. It tells people what to come for and when to arrive. It uses what already happens, so it's a quick habit, not a new task.
+6. **Weekend pre-orders.** Pastry boxes or cakes ordered ahead for weekend pickup. They catch demand that early sell-outs currently lose, and could use the idle $16k prover. This overlaps with the online ordering brief on `rt-Architect/online-ordering-cakes-corporate`. Check it doesn't add the customer back-and-forth Frances is worried about.
+7. **Free collaborations.** A run club or walking group that finishes at ENA, or a joint offer with a nearby business, to bring in people from further away at no cost. These replace paid creators. Check they add no tasks for Ji.
 
 ## Existing tools to compare
 
